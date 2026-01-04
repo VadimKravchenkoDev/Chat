@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "37358095230",
+    "project_id": "chat-d5951",
+    "storage_bucket": "chat-d5951.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:37358095230:android:5f6fd2a8ff5238b3ff812f",
+        "android_client_info": {
+          "package_name": "com.kravchenkovadim.chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA13LJSfIZmIyxeQeVepKFr2-Y_esJHHAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
